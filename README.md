@@ -10,6 +10,7 @@ The goal of this repository is to keep reusable workflows modular: install or us
 |---|---|
 | [Engineering Concept Explainer](skills/engineering-concept-explainer/SKILL.md) | Explains scientific, mathematical, AI/ML, and engineering topics in clear, natural language while preserving technical depth. |
 | [Engineering Conversation Brief](skills/engineering-conversation-brief/SKILL.md) | Transforms long technical conversations into concise, standalone engineering/science reference PDFs. |
+| [Code Flow Explainer](skills/code-flow-explainer/SKILL.md) | Explains source code through concise execution flows, call/data-flow diagrams, and precise engineering terminology. |
 
 ## Repository structure
 
@@ -22,6 +23,8 @@ claude-skills/
     │   └── SKILL.md
     ├── engineering-conversation-brief/
     │   └── SKILL.md
+    ├── code-flow-explainer/
+    │   └── SKILL.md
     └── <another-skill>/
         └── SKILL.md
 ```
@@ -33,6 +36,7 @@ Each skill is self-contained. To use a skill in Claude Code, install it with the
 ```bash
 npx skills add MuhammadKotb/claude-skills --skill engineering-concept-explainer -a claude-code
 npx skills add MuhammadKotb/claude-skills --skill engineering-conversation-brief -a claude-code
+npx skills add MuhammadKotb/claude-skills --skill code-flow-explainer -a claude-code
 ```
 
 Add `-g` to install globally. Use `--skill '*'` to install all skills from this repository.
