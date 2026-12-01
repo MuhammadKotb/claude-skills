@@ -9,6 +9,7 @@ The goal of this repository is to keep reusable workflows modular: install or us
 | Skill | What it does |
 |---|---|
 | [Engineering Concept Explainer](skills/engineering-concept-explainer/SKILL.md) | Explains scientific, mathematical, AI/ML, and engineering topics in clear, natural language while preserving technical depth. |
+| [Engineering Conversation Brief](skills/engineering-conversation-brief/SKILL.md) | Transforms long technical conversations into concise, standalone engineering/science reference PDFs. |
 
 ## Repository structure
 
@@ -19,20 +20,24 @@ claude-skills/
 └── skills/
     ├── engineering-concept-explainer/
     │   └── SKILL.md
+    ├── engineering-conversation-brief/
+    │   └── SKILL.md
     └── <another-skill>/
         └── SKILL.md
 ```
 
 ## Using a skill
 
-Each skill is self-contained. To use one in Claude:
+Each skill is self-contained. To use a skill in Claude Code, install it with the [Vercel Skills CLI](https://github.com/vercel-labs/skills):
 
-1. Open the skill directory.
-2. Download its `SKILL.md` (and any supporting files it may include).
-3. Package the skill directory as a ZIP if required by Claude's skill uploader.
-4. In Claude, open **Settings → Capabilities → Skills** and upload/enable the skill.
+```bash
+npx skills add MuhammadKotb/claude-skills --skill engineering-concept-explainer -a claude-code
+npx skills add MuhammadKotb/claude-skills --skill engineering-conversation-brief -a claude-code
+```
 
-See [Anthropic's Skills documentation](https://docs.anthropic.com/en/docs/claude-code/skills) for current setup details.
+Add `-g` to install globally. Use `--skill '*'` to install all skills from this repository.
+
+For Claude's built-in Skills support, see [Anthropic's Skills documentation](https://docs.anthropic.com/en/docs/claude-code/skills).
 
 ## Adding a skill
 
